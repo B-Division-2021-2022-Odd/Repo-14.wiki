@@ -6,6 +6,6 @@
 |3|Automatic Mixer juice  Grinder| Perform mixing of fruits|12v Battery, Wire, Switch, Pvc pipe ,Glue, Container ,Blade.| Convert Electrical energy to Mechanical Energy..|https://youtu.be/jNmZkL35lkQ|246|Manjunath.B|
 |4|Mini Mixer Machine| Perform Mixing of liquid|Cycle porke,DC motor,Switch,Wire,Glue.|Convert Electrical Energy to Mechanical Energy|https://youtu.be/2aug3_jYBtc|246|Manjunath.B|
 |5|chilli mixture| perform powdering of chilli |DC motor, glue gun ,one big size button , 3 blades,cardboadr,dc motor speed controler, +ve and _ve wires |....|https://youtu.be/QXP3Fbc7GwM|206|Anuspoorti|
-|6|coffee mixer |preparing coffee|9volt battery, DC motor, glue gun, 9 volt battery connector, mini On Off switch ,lolipop stick|.....|https://youtu.be/mUSF9cT7KzU|206|Anuspoorti|
-|7|chilli cutter|Cutting of chilli’s|plastic jar, dc motor,holder,blade,battery,wires|……|https://youtu.be/BqQpbWYO9gA|262|ANJALI D|
-|8|Mixture machine|Powdering of stuff|blades,straw,glue gun,dc motor ,wires with switch|…..|https://Youtu.be/6p0XL0i-d9U|262|ANJALI D|
+|6|coffee mixer |preparing coffee|9volt battery, DC motor, glue gun, 9 volt battery connector, mini On Off switch ,lolipop stick|....|https://youtu.be/mUSF9cT7KzU|206|Anuspoorti|
+|7|chilli cutter|Cutting of chilli’s|plastic jar, dc motor,holder,blade,battery,wires|converts mechanical to electrical energy|https://youtu.be/BqQpbWYO9gA|262|ANJALI D|
+|8|Mixture machine|Powdering of stuff|blades,straw,glue gun,dc motor ,wires with switch|converts mechanical energy to electrical energy|https://Youtu.be/6p0XL0i-d9U|262|ANJALI D|
