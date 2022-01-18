@@ -7,9 +7,10 @@
 
 ## 2.1 FUNCTION TREE
 
+![IMAGE](file:///C:/Users/NIKITA/Desktop/AUTOMATIC%20MIXING%20MACHINE.JPG.jpg)
 
 
-
+[...](file:///C:/Users/NIKITA/Desktop/AUTOMATIC%20MIXING%20MACHINE.JPG.jpg)
 
 
 
