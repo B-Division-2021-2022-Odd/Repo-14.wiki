@@ -3,7 +3,7 @@ In todays generation machine plays very important role................
 
 ### 1.0 Problem Defination
 1. Need statement "AUTOMATIC POWDERING MACHINE"
-1. Designers "SHREYAS" "MANJUNATH" "ANUSPOORTI" "ANJALI"
+1. Designers "SHREYAS","MANJUNATH","ANUSPOORTI","ANJALI"
 1. Clint:
 1. User: unisex
 
