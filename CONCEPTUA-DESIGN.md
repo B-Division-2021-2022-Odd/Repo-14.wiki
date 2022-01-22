@@ -1,9 +1,13 @@
 ## 2.0 Establishing function
 |SI.NO|FUNCTIONS|
 |--|-----|
-1.|---|
-2.|---|
-3.|--|
+1.|Grind|
+2.|Portable|
+3.|Multifunctional blades|
+4.|Storage|
+5.|Elegant design|
+6.|Speed|
+7.|Pricing|
 
 ## 2.1 FUNCTION TREE
 
@@ -25,6 +29,8 @@
 1. Storage Unit
 2. Mixing Unit
 3. Dispense
+4. Storage
+5. Motor
 
 ## 2.3 MORPHOLOGICAL CHART-Establishing Means
 
