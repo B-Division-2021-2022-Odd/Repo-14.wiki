@@ -10,20 +10,7 @@
 7.|Pricing|
 
 ## 2.1 FUNCTION TREE
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+|![tree](file:///C:/Users/NIKITA/Desktop/AUTOMATIC%20MIXING%20MACHINE.JPG.jpg)|
 
 ## 2.2 SUB SYSTEM IDENTIFICATION
 1. Storage Unit
@@ -44,6 +31,7 @@
 
 ## 2.4 CONCEPT GENERATION
 ### 2.4.1 Concept 1
+
 
 
 ### 2.4.2 Concept 2
