@@ -40,5 +40,5 @@
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/20220124_123400.jpg)
 
 ### 2.4.4 Concept 4
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/IMG_20220124_143627.jpg)
 
