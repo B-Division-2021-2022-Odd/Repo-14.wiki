@@ -32,8 +32,6 @@
 ## 2.4 CONCEPT GENERATION
 ### 2.4.1 Concept 1
 
-
-
 ### 2.4.2 Concept 2
 
 
