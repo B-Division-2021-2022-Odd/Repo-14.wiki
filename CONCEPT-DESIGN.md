@@ -37,7 +37,7 @@
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/PHOTO-2022-01-20-09-43-15%20(1).jpg)
 
 ### 2.4.3 Concept 3
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/20220124_123400.jpg)
 
 ### 2.4.4 Concept 4
 
