@@ -3,5 +3,9 @@
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/IMG-20220214-125200.jpg)
 
+## Dc motor
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Screenshots.png)
+
+
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Screenshots%20(1).png)
