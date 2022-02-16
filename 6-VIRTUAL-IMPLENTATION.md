@@ -30,7 +30,7 @@
 |1|Dc motor|-|60 rpm|2|-|
 |2|Nuts|-|-|60|-|
 |3|Rod| Steel| Tough and strong|2|Standing|
-|4|L clamp|Steel|-|-|8|-|
+|4|L clamp|Steel|-|8|-|
 |5|Flange coupler|-|-|2|-|
 |6| Container| Plastic|-|1|-|
 |7|Body| Steel| Tough and strong|-|
