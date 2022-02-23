@@ -14,8 +14,13 @@
 ## 6.1.4 Supporting frame 
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Screenshots%20(2).png)
+
 ## 6.1.5 Base & Supporting Frame
+
 ![Base & support ](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Base%20%26%20supporting%20frame.png)
+
+## 6.1.6 Main Shaft
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Shaft.png)
 
 # 6.2 Circuit diagram 
 ![Circuit](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Screenshot%20(6).png)
