@@ -21,6 +21,9 @@
 ## 6.1.6 Main Shaft
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Shaft.png)
 
+## 6.1.7 Gear Motor
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Motor.png)
+
 
 
 
