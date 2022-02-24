@@ -29,7 +29,7 @@
 
 # Circuit diagram
 
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Screenshot%20(20).png)
 
 # 6.3 Flow Chart
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/New%20Microsoft%20PowerPoint%20Presentation.jpg)
