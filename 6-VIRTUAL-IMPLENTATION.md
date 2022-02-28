@@ -30,6 +30,9 @@
 ## 6.1.9 Driving Shaft
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Driving%20Shaft.png)
 
+## 6.2.0 Flange Coupling 
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Flange.png)
+
 
 # Circuit diagram
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/2022-02-25.png)
