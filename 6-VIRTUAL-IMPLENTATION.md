@@ -27,6 +27,9 @@
 ## 6.1.8 Vessle Handel
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Container%20handel.png)
 
+## 6.1.9 Driving Shaft
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Driving%20Shaft.png)
+
 
 # Circuit diagram
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/2022-02-25.png)
