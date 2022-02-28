@@ -24,7 +24,8 @@
 ## 6.1.7 Gear Motor
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Motor.png)
 
-
+## 6.1.8 Vessle Handel
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/Container%20handel.png)
 
 
 # Circuit diagram
