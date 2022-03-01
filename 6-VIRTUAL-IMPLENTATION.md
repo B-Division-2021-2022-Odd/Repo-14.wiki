@@ -38,7 +38,6 @@
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/2022-02-25.png)
 
 # 6.3 Flow Chart
-![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/New%20Microsoft%20PowerPoint%20Presentation.jpg)
 
 
 # 6.4 Bill of materials (BOM)
