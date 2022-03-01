@@ -39,6 +39,7 @@
 
 # 6.3 Flow Chart
 
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/New%20flowchart.jpg)
 
 # 6.4 Bill of materials (BOM)
 
