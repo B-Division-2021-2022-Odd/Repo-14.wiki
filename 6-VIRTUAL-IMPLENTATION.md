@@ -1,8 +1,7 @@
 # 6.1 3D MODELING
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/FINAL%20assembly.png)
-## 6.1.1 Storage 
-
-![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/IMG-20220214-125200.jpg)
+## 6.1.1 Storage
+![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/IMG-20220302-WA0001.jpg)
 
 ## 6.1.2 Dc motor
 
