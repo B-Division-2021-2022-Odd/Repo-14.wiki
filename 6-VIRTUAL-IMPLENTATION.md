@@ -1,4 +1,5 @@
 # 6.1 3D MODELING
+## 6.1.0 FINAL ASSEMBLY* * 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/FINAL%20assembly.png)
 ## 6.1.1 Storage
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-14/blob/main/IMG-20220302-WA0001.jpg)
